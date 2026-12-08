@@ -2,9 +2,10 @@
 
 An interactive 3D music analytics lab, live Web Audio beat synthesizer, 16-step neon sequencer, and Python/ML showcase built with React, Three.js (`@react-three/fiber`), Recharts, Tailwind CSS, and Bun.
 
-## Open Locally
+## Live & Local Links
 
-- **Localhost Link**: http://localhost:5173/ *(active while the server is running)*
+- **GitHub Pages (24/7, works when PC is off)**: https://blue-spade.github.io/https-github.com-your-username-spotipulse-2025/
+- **Localhost Link (while local server is running)**: http://localhost:5173/
 
 ### Start the Server
 ```powershell
