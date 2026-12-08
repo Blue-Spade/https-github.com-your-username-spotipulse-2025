@@ -1,0 +1,6 @@
+node_modules/
+dist/
+spotipulse-2025.html
+*.log
+.DS_Store
+Thumbs.db
